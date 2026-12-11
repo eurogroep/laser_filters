@@ -75,7 +75,7 @@ public:
         nh_(node),
         tf_(NULL),
         buffer_(nh_->get_clock()),
-        scan_sub_(nh_, "scan", rmw_qos_profile_sensor_data),
+        scan_sub_(nh_, "scan", rclcpp::SensorDataQoS()),
         tf_filter_(NULL),
         filter_chain_("sensor_msgs::msg::LaserScan")
   {
