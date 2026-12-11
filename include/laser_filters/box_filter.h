@@ -49,8 +49,8 @@
 
 #include <filters/filter_base.hpp>
 
-#include <tf2/transform_datatypes.h>
-#include <tf2_ros/transform_listener.h>
+#include <tf2/transform_datatypes.hpp>
+#include <tf2_ros/transform_listener.hpp>
 #include <sensor_msgs/msg/laser_scan.hpp>
 
 typedef tf2::Vector3 Point;
