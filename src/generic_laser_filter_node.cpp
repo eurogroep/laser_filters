@@ -39,7 +39,7 @@ typedef tf2_ros::TransformListener TransformListener;
 
 #define NO_TIMER
 
-#include "message_filters/subscriber.h"
+#include "message_filters/subscriber.hpp"
 #include "filters/filter_chain.hpp"
 
 using namespace std::chrono_literals;
